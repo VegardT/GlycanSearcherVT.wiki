@@ -19,7 +19,6 @@ This will be a simple walkthrough to get you start working with the GlycanSearch
 [[https://github.com/VegardT/GlycanSearcherVT/blob/master/GlycanSearcherVT-0.0.2/Wiki/GUI.png]]
 
  
-
 5.  To load a dataset use the open button to select file (note GlycanSearcherVT will only accept files in MGF format). If you want to store a file with the spectra GlycanSearcherVT have calculated to contain glycans please press select output. Set parameters to desired values and hit find glycans. The analysis may take seconds to several minutes depending on file size and parameter size. Should the analysis take too much time, try to increase threshold and lower the sensitivity in parameters.
 [[https://github.com/VegardT/GlycanSearcherVT/blob/master/GlycanSearcherVT-0.0.2/Wiki/Parameters.png]]
 
@@ -34,18 +33,18 @@ The dataset properties will give information about the contents of the dataset.
 
  
 
-7.  The spectrum panel contains table of all spectrums and information for each one. The table is interactable and pressing a row will display spectrum and graph.
+8.  The spectrum panel contains table of all spectrums and information for each one. The table is interactable and pressing a row will display spectrum and graph.
 
 [[https://github.com/VegardT/GlycanSearcherVT/blob/master/GlycanSearcherVT-0.0.2/Wiki/Spectrum%20properties.png]]
 
  
 
 
-8.  The graph panel displays the graphs created for the spectrum. The vertices are interactable and can be moved and selected. A selected vertex will be displayed in the spectrum panel.
+9.  The graph panel displays the graphs created for the spectrum. The vertices are interactable and can be moved and selected. A selected vertex will be displayed in the spectrum panel.
 
 
  [[https://github.com/VegardT/GlycanSearcherVT/blob/master/GlycanSearcherVT-0.0.2/Wiki/Graph%20and%20spectrum.png|]]
 
 
 
-9.  The clear button will clear the program for you to start over with a new analysis.
+10.  The clear button will clear the program for you to start over with a new analysis.
