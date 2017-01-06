@@ -1,4 +1,4 @@
- Welcome to theGlycanSearcherVT wiki!
+ Welcome to the GlycanSearcherVT wiki!
 
 This will be a simple walkthrough to get you start working with the GlycanSearcherVT. I will try to keep it short and sweet to get you started as soon as possible.
 
