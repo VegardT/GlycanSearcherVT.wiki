@@ -32,3 +32,5 @@ The dataset properties will give information about the contents of the dataset.
 
 
  [[https://github.com/VegardT/GlycanSearcherVT/blob/master/GlycanSearcherVT-0.0.2/Wiki/Graph%20and%20spectrum.png|]]
+
+10. The clear button will clear the program for you to start over with a new analysis.
