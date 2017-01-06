@@ -1,9 +1,13 @@
  Welcome to theGlycanSearcherVT wiki!
 
 This will be a simple walkthrough to get you start working with the GlycanSearcherVT. I will try to keep it short and sweet to get you started as soon as possible.
+
 1.  Download GlycanSearcherVT from github (https://github.com/VegardT/GlycanSearcherVT)
+
 1.  After downloading from github, unzip the file.
+
 1.  The downloaded map (GlycanSearcher 0.0.2 master) will contain a map called GlycanSearcherVT-0.0.2. This map contains the JAR file (GlycanSearcherVT-0.0.2) to start the software.
+
 
 [[https://github.com/VegardT/GlycanSearcherVT/blob/master/GlycanSearcherVT-0.0.2/Wiki/File%20position.png]]
 
